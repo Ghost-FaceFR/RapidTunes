@@ -69,7 +69,7 @@ La lecture de médias déjà présents sur votre ordinateur reste accessible hor
 
 ## Licence et transparence
 
-RapidTunes est un logiciel propriétaire et **n'est pas open source**. Ce dépôt public contient les installateurs et les informations destinées aux utilisateurs ; le code source de l'application n'y est pas publié.
+RapidTunes est un logiciel propriétaire et **n'est pas open source**. Ce dépôt public contient les installateurs et les informations destinées aux utilisateurs, le code source de l'application n'y est pas publié.
 
 - [Contrat de licence](LICENSE)
 - [Conditions d'utilisation](legal/TERMS.md)
